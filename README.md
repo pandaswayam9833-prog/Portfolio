@@ -1,5 +1,8 @@
 # 🌐 Personal Portfolio Website
 
+## 👨‍💻 Author
+**Swayam Panda**
+
 ## About the Project
 This is my personal portfolio website, designed to showcase my skills, creativity, projects, and experience as a web designer. It features a modern and attractive interface with a focus on clean design and user-friendly navigation.
 
@@ -16,7 +19,6 @@ This is my personal portfolio website, designed to showcase my skills, creativit
 ## 🛠️ Technologies Used
 - HTML5
 - CSS3
-- JavaScript
 
 ## 🎯 Purpose
 The purpose of this portfolio is to showcase my web designing skills, highlight my projects, and build my online presence as a creative web developer.
@@ -26,9 +28,6 @@ The purpose of this portfolio is to showcase my web designing skills, highlight 
 - Add animations and interactive effects
 - Improve project showcase
 - Add a functional contact form
-
-## 👨‍💻 Author
-**Swayam Panda**
 
 Aspiring Web Designer & Frontend Developer
 
