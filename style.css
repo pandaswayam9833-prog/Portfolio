@@ -411,71 +411,346 @@ footer {
     }
 }
 
-/* Responsive */
 
-@media (max-width: 900px) {
+/* RESPONSIVE */
+
+/* Laptop and small desktop */
+@media (max-width: 1200px) {
+
+    header {
+        padding: 20px 5%;
+    }
+
+    nav {
+        gap: 35px;
+    }
+
+    #no {
+        margin-right: 0;
+    }
 
     .home {
+        padding-left: 5%;
+        padding-right: 5%;
+        gap: 30px;
+    }
+
+    .circle {
+        width: 300px;
+        height: 300px;
+    }
+
+    .project-card {
+        padding: 35px;
+    }
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+
+    header {
+        padding: 18px 4%;
+        gap: 15px;
+    }
+
+    .logo img {
+        width: 140px;
+        height: 55px;
+    }
+
+    nav {
+        gap: 20px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    #no {
+        width: 70px;
+        margin-right: 0;
+    }
+
+    .home {
+        min-height: 100vh;
         flex-direction: column-reverse;
+        justify-content: center;
         text-align: center;
-        padding-top: 150px;
+        padding: 150px 6% 60px;
+        gap: 40px;
     }
 
     .home-content {
         max-width: 100%;
     }
 
-    .description {
-        margin: 25px auto;
+    .home h1 {
+        font-size: clamp(38px, 7vw, 60px);
     }
 
-    .buttons,
-    .socials {
-        justify-content: center;
+    .home h2 {
+        font-size: 26px;
+    }
+
+    .description {
+        max-width: 650px;
+        margin: 20px auto;
     }
 
     .circle {
-        width: 250px;
-        height: 250px;
+        width: 260px;
+        height: 260px;
+    }
+
+    #sill {
+        height: auto;
+        max-width: 100%;
+        padding: 25px;
+        font-size: 16px;
+    }
+
+    #about {
+        padding: 30px 6%;
+    }
+
+    .about-content {
+        min-height: auto;
+        font-size: 16px;
+    }
+
+    .para1 {
+        width: 100%;
     }
 
     .project-container {
         grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .project-card {
+        padding: 30px;
+    }
+
+    .contact {
+        height: auto;
+        padding-bottom: 50px;
     }
 }
 
+/* Mobile */
 @media (max-width: 600px) {
 
     header {
-        padding: 20px 5%;
+        padding: 12px 4%;
         flex-direction: column;
-        gap: 15px;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .logo img {
+        width: 130px;
+        height: 45px;
     }
 
     nav {
+        width: 100%;
         gap: 15px;
-        flex-wrap: wrap;
         justify-content: center;
+        flex-wrap: wrap;
     }
 
     nav a {
         font-size: 12px;
     }
 
+    .contact-container {
+        display: flex;
+        justify-content: center;
+    }
+
+    #no {
+        width: 75px;
+        padding: 5px 10px;
+        font-size: 13px;
+        margin: 0;
+    }
+
+    .home {
+        padding: 170px 5% 50px;
+        gap: 30px;
+    }
+
+    .home h1 {
+        font-size: clamp(32px, 9vw, 45px);
+        line-height: 1.2;
+        overflow-wrap: break-word;
+    }
+
     .home h2 {
-        font-size: 22px;
+        font-size: 21px;
+        margin: 15px 0;
     }
 
-    .section-title {
-        font-size: 30px;
+    .intro {
+        font-size: 12px;
+        letter-spacing: 3px;
     }
 
-    .skill-container,
-    .project-container {
-        grid-template-columns: 1fr;
+    .description {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .circle {
+        width: 210px;
+        height: 210px;
+        padding: 5px;
+    }
+
+    .circle img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 50%;
     }
 
     section {
-        padding: 80px 6%;
+        padding: 50px 5%;
+    }
+
+    .section-title {
+        font-size: 28px;
+        padding: 30px 10px;
+        padding-top: 50px;
+        margin: 10px 0;
+    }
+
+    #pace {
+        padding-top: 60px;
+    }
+
+    #sill {
+        height: auto;
+        padding: 15px 5px;
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    #projects {
+        height: auto;
+        padding: 40px 5%;
+    }
+
+    .project-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .project-card {
+        padding: 30px 25px;
+    }
+
+    .project-icon {
+        font-size: 35px;
+        margin-bottom: 15px;
+    }
+
+    .project-card h3 {
+        font-size: 20px;
+    }
+
+    .project-card p {
+        font-size: 14px;
+    }
+
+    #about {
+        padding: 30px 5%;
+    }
+
+    .about-content {
+        min-height: auto;
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .para1 {
+        width: 100%;
+    }
+
+    .contact {
+        height: auto;
+        padding: 40px 5%;
+    }
+
+    .icon {
+        gap: 15px;
+        padding: 25px 10px;
+        flex-wrap: wrap;
+    }
+
+    .new {
+        width: 40px;
+        height: 40px;
+        font-size: 22px;
+    }
+
+    #number {
+        height: auto;
+        padding: 10px;
+        font-size: 14px;
+        flex-wrap: wrap;
+    }
+
+    footer {
+        padding: 20px 10px;
+        font-size: 12px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 380px) {
+
+    nav {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    .home h1 {
+        font-size: 32px;
+    }
+
+    .home h2 {
+        font-size: 18px;
+    }
+
+    .circle {
+        width: 180px;
+        height: 180px;
+    }
+
+    .project-card {
+        padding: 25px 20px;
+    }
+
+    .section-title {
+        font-size: 25px;
+    }
+}
+
+/* Landscape Mobile */
+@media (max-height: 500px) and (max-width: 900px) {
+
+    .home {
+        min-height: auto;
+        padding-top: 130px;
+        padding-bottom: 50px;
+    }
+
+    .circle {
+        width: 180px;
+        height: 180px;
     }
 }
